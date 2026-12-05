@@ -22,6 +22,7 @@
 | [samuelgoto/micropod](https://github.com/samuelgoto/micropod) | JavaScript | November, 2026 | 13 |
 | [threddyrex/rustproto](https://github.com/threddyrex/rustproto) 🦖 | Rust | November, 2026 | 10 |
 | [ewanc26/metalbear](https://github.com/ewanc26/metalbear) | C | November, 2026 | 7 |
+| [tsirysndr/clojure-pds](https://github.com/tsirysndr/clojure-pds) | Clojure | November, 2026 | 1 |
 | [malpercio-dev/ezpds](https://github.com/malpercio-dev/ezpds) | Rust | November, 2026 | - |
 | [joshlacal/Swan](https://github.com/joshlacal/Swan) | Swift | November, 2026 | - |
 
