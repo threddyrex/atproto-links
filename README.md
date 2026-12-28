@@ -23,6 +23,7 @@
 | [socialde.pt/kakuna-pds](https://tangled.org/socialde.pt/kakuna-pds) | Go | December, 2026 | 11 |
 | [threddyrex/rustproto](https://github.com/threddyrex/rustproto) 🦖 | Rust | November, 2026 | 10 |
 | [ewanc26/metalbear](https://github.com/ewanc26/metalbear) | C | November, 2026 | 7 |
+| [beardeddutchman.services/shiftwind](https://tangled.org/beardeddutchman.services/shiftwind) | Go | December, 2026 | 3 |
 | [tsirysndr/clojure-pds](https://github.com/tsirysndr/clojure-pds) | Clojure | November, 2026 | 1 |
 | [malpercio-dev/ezpds](https://github.com/malpercio-dev/ezpds) | Rust | November, 2026 | - |
 | [joshlacal/Swan](https://github.com/joshlacal/Swan) | Swift | November, 2026 | - |
