@@ -20,6 +20,7 @@
 | [alteran-social/alteran](https://github.com/alteran-social/alteran) | TypeScript | November, 2026 | 29 |
 | [threddyrex/dnproto](https://github.com/threddyrex/dnproto) 🦖 | C# | November, 2026 | 13 |
 | [samuelgoto/micropod](https://github.com/samuelgoto/micropod) | JavaScript | November, 2026 | 13 |
+| [socialde.pt/kakuna-pds](https://tangled.org/socialde.pt/kakuna-pds) | Go | December, 2026 | 11 |
 | [threddyrex/rustproto](https://github.com/threddyrex/rustproto) 🦖 | Rust | November, 2026 | 10 |
 | [ewanc26/metalbear](https://github.com/ewanc26/metalbear) | C | November, 2026 | 7 |
 | [tsirysndr/clojure-pds](https://github.com/tsirysndr/clojure-pds) | Clojure | November, 2026 | 1 |
