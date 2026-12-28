@@ -26,6 +26,7 @@
 | [tsirysndr/clojure-pds](https://github.com/tsirysndr/clojure-pds) | Clojure | November, 2026 | 1 |
 | [malpercio-dev/ezpds](https://github.com/malpercio-dev/ezpds) | Rust | November, 2026 | - |
 | [joshlacal/Swan](https://github.com/joshlacal/Swan) | Swift | November, 2026 | - |
+| [zzstoatzz.io/vampds](https://knotless.dev/zzstoatzz.io/vampds) | Blood | December, 2026 | - |
 
 
 &nbsp;
