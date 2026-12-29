@@ -45,6 +45,7 @@ Archived:
 | [alice.mosphere.at/perlsky](https://tangled.org/alice.mosphere.at/perlsky) | Perl | March, 2026 | 12 |
 | [desertthunder.dev/PDSharp](https://tangled.org/desertthunder.dev/PDSharp) | F# | January, 2026 | 4 |
 | [mary.my.id/danaus](https://tangled.org/mary.my.id/danaus) | TypeScript | May, 2026 | 5 |
+| [isgudtek/mypds](https://github.com/isgudtek/mypds) | Python | May, 2026 | 2 |
 
 
 &nbsp;
