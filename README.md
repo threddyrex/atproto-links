@@ -6,27 +6,27 @@
 
 | Implementation | Language(s) | Last Updated | ⭐ (Repo Stars) |
 | --- | --- | --- | --- |
-| [bluesky-social/pds](https://github.com/bluesky-social/pds) | TypeScript, Go | November, 2026 | 2,700 |
-| [blacksky/rsky](https://github.com/blacksky-algorithms/rsky) | Rust | November, 2026 | 724 |
-| [tranquil.farm/tranquil](https://tangled.org/tranquil.farm/tranquil-pds) | Rust | November, 2026 | 631 |
-| [ascorbic/cirrus](https://github.com/ascorbic/cirrus) | TypeScript | November, 2026 | 481 |
-| [haileyok/cocoon](https://github.com/haileyok/cocoon) | Go | November, 2026 | 129 |
-| [snarfed/arroba](https://github.com/snarfed/arroba) | Python | November, 2026 | 81 |
-| [futur.blue/pegasus](https://tangled.org/futur.blue/pegasus) | OCaml | November, 2026 | 69 |
-| [jazware/vlpds](https://github.com/jazware/vlpds) | Rust | November, 2026 | 65 |
-| [ngerakines.me/atproto-crates](https://tangled.org/ngerakines.me/atproto-crates) | Rust | November, 2026 | 58 |
-| [chadtmiller.com/pds.js](https://tangled.org/chadtmiller.com/pds.js) | JavaScript | November, 2026 | 49 |
-| [zat.dev/zds](https://tangled.org/zat.dev/zds) | Zig | November, 2026 | 47 |
-| [alteran-social/alteran](https://github.com/alteran-social/alteran) | TypeScript | November, 2026 | 29 |
-| [threddyrex/dnproto](https://github.com/threddyrex/dnproto) 🦖 | C# | November, 2026 | 13 |
-| [samuelgoto/micropod](https://github.com/samuelgoto/micropod) | JavaScript | November, 2026 | 13 |
+| [bluesky-social/pds](https://github.com/bluesky-social/pds) | TypeScript, Go | December, 2026 | 2,700 |
+| [blacksky/rsky](https://github.com/blacksky-algorithms/rsky) | Rust | December, 2026 | 728 |
+| [tranquil.farm/tranquil](https://tangled.org/tranquil.farm/tranquil-pds) | Rust | December, 2026 | 693 |
+| [ascorbic/cirrus](https://github.com/ascorbic/cirrus) | TypeScript | December, 2026 | 491 |
+| [haileyok/cocoon](https://github.com/haileyok/cocoon) | Go | December, 2026 | 140 |
+| [snarfed/arroba](https://github.com/snarfed/arroba) | Python | December, 2026 | 81 |
+| [futur.blue/pegasus](https://tangled.org/futur.blue/pegasus) | OCaml | December, 2026 | 70 |
+| [jazware/vlpds](https://github.com/jazware/vlpds) | Rust | December, 2026 | 69 |
+| [ngerakines.me/atproto-crates](https://tangled.org/ngerakines.me/atproto-crates) | Rust | December, 2026 | 61 |
+| [chadtmiller.com/pds.js](https://tangled.org/chadtmiller.com/pds.js) | JavaScript | December, 2026 | 49 |
+| [zat.dev/zds](https://tangled.org/zat.dev/zds) | Zig | December, 2026 | 47 |
+| [alteran-social/alteran](https://github.com/alteran-social/alteran) | TypeScript | December, 2026 | 30 |
+| [threddyrex/dnproto](https://github.com/threddyrex/dnproto) 🦖 | C# | December, 2026 | 14 |
+| [samuelgoto/micropod](https://github.com/samuelgoto/micropod) | JavaScript | November, 2026 | 14 |
 | [socialde.pt/kakuna-pds](https://tangled.org/socialde.pt/kakuna-pds) | Go | December, 2026 | 11 |
-| [threddyrex/rustproto](https://github.com/threddyrex/rustproto) 🦖 | Rust | November, 2026 | 10 |
-| [ewanc26/metalbear](https://github.com/ewanc26/metalbear) | C | November, 2026 | 7 |
+| [threddyrex/rustproto](https://github.com/threddyrex/rustproto) 🦖 | Rust | December, 2026 | 11 |
+| [ewanc26/metalbear](https://github.com/ewanc26/metalbear) | C | December, 2026 | 8 |
 | [beardeddutchman.services/shiftwind](https://tangled.org/beardeddutchman.services/shiftwind) | Go | December, 2026 | 3 |
-| [tsirysndr/clojure-pds](https://github.com/tsirysndr/clojure-pds) | Clojure | November, 2026 | 1 |
-| [malpercio-dev/ezpds](https://github.com/malpercio-dev/ezpds) | Rust | November, 2026 | - |
-| [joshlacal/Swan](https://github.com/joshlacal/Swan) | Swift | November, 2026 | - |
+| [tsirysndr/clojure-pds](https://github.com/tsirysndr/clojure-pds) | Clojure | December, 2026 | 1 |
+| [malpercio-dev/ezpds](https://github.com/malpercio-dev/ezpds) | Rust | December, 2026 | 1 |
+| [joshlacal/Swan](https://github.com/joshlacal/Swan) | Swift | December, 2026 | - |
 
 
 &nbsp;
